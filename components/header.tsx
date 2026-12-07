@@ -35,7 +35,7 @@ export function Header() {
           {site.name}_
         </Link>
 
-        <nav aria-label="Main" className="absolute left-1/2 hidden -translate-x-1/2 gap-7 lg:flex">
+        <nav aria-label="Main" className="absolute left-1/2 hidden -translate-x-1/2 gap-7 xl:flex">
           {navigation.map((item) => (
             <Link key={item.href} className="nav-link stroke-link" href={item.href}>
               {item.label}
@@ -46,7 +46,7 @@ export function Header() {
         <button
           type="button"
           popoverTarget={contactPanelId}
-          className="nav-link hidden h-full cursor-pointer items-center gap-2 lg:flex"
+          className="nav-link hidden h-full cursor-pointer items-center gap-2 xl:flex"
         >
           {home.contactLabel}
           <Chevron />
@@ -60,7 +60,7 @@ export function Header() {
         <button
           type="button"
           popoverTarget={menuPanelId}
-          className="nav-link flex h-full cursor-pointer items-center gap-2 lg:hidden"
+          className="nav-link flex h-full cursor-pointer items-center gap-2 xl:hidden"
         >
           Menu
           <Chevron />
