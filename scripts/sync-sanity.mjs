@@ -20,7 +20,7 @@ const mode = process.argv.includes("--remote") ? "remote" : process.argv.include
 const assetFields = `{ _id, url, "width": metadata.dimensions.width, "height": metadata.dimensions.height }`;
 const photoFields = `{ credit, alt, "crop": image.crop, "hotspot": image.hotspot, "asset": image.asset->${assetFields} }`;
 const imageFields = `{ alt, crop, hotspot, "asset": asset->${assetFields} }`;
-const pageFields = `title, intro, description`;
+const pageFields = `title, description`;
 
 const query = `{
   "settings": *[_id == "siteSettings"][0]{ email, instagram, copyright, description },
@@ -34,7 +34,6 @@ const query = `{
     clientsHeading,
     workHeading,
     servicesHeading,
-    servicesIntro,
     "servicesPhoto": servicesPhoto${photoFields}
   },
   "about": *[_id == "aboutPage"][0]{ ${pageFields}, statement, paragraphs, "photo": photo${photoFields} },
@@ -151,7 +150,6 @@ function toSiteContent({ settings, home, about, work, services, clients }, isRem
 
   const page = (document) => ({
     title: document.title,
-    intro: document.intro ?? "",
     description: document.description ?? "",
   });
 
@@ -205,7 +203,6 @@ function toSiteContent({ settings, home, about, work, services, clients }, isRem
       workHeading: home.workHeading,
       services: {
         heading: home.servicesHeading,
-        intro: home.servicesIntro ?? "",
         photo: photo(home.servicesPhoto),
       },
     },

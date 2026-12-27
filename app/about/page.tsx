@@ -10,13 +10,13 @@ export default function AboutPage() {
 
   return (
     <main>
-      <PageHeader title={about.title} intro={about.intro} />
+      <PageHeader title={about.title} />
       <section className="grid border-t border-navy md:grid-cols-2">
         <div className="flex flex-col p-gutter md:border-r md:border-navy">
-          <p className="max-w-[22em] text-statement">{about.statement}</p>
+          <p className="max-w-[22em] whitespace-pre-line text-statement">{about.statement}</p>
           <div className="mt-10 flex max-w-[34rem] flex-col gap-5">
             {about.paragraphs.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
+              <p key={paragraph} className="whitespace-pre-line">{paragraph}</p>
             ))}
           </div>
           {photo.credit && (

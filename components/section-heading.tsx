@@ -11,7 +11,7 @@ export function SectionHeading({ title, link, className = "border-b border-navy"
     <div className={`flex items-baseline justify-between gap-6 p-gutter ${className}`}>
       <h2>{title}</h2>
       {link && (
-        <Link className="nav-link stroke-link shrink-0" href={link.href}>
+        <Link className="heading-link stroke-link shrink-0" href={link.href}>
           {link.label}
         </Link>
       )}

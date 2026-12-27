@@ -93,6 +93,7 @@ export const homePage = defineType({
       type: "text",
       rows: 3,
       group: "services",
+      hidden: true,
     }),
     defineField({
       name: "servicesPhoto",

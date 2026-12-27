@@ -20,7 +20,7 @@ export function Hero() {
 
       <div className="grid flex-1 border-t border-navy md:grid-cols-3">
         <div className="flex flex-col items-start gap-8 border-navy p-gutter md:border-r">
-          <p className="max-w-[26rem]">{home.intro}</p>
+          <p className="max-w-[24em] text-statement">{home.intro}</p>
           <a className="action" href={`mailto:${settings.email}`}>
             {home.contactLabel}
           </a>

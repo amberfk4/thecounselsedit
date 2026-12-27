@@ -21,7 +21,6 @@ export type ClientLogo = {
 
 export type Page = {
   title: string;
-  intro: string;
   description: string;
 };
 
@@ -51,7 +50,7 @@ export type SiteContent = {
     about: { statement: string; text: string };
     clientsHeading: string;
     workHeading: string;
-    services: { heading: string; intro: string; photo: Photo };
+    services: { heading: string; photo: Photo };
   };
   about: Page & { statement: string; paragraphs: string[]; photo: Photo };
   work: Page & { projects: Project[] };

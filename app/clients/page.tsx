@@ -8,7 +8,7 @@ export const metadata = pageMetadata(clients, "/clients");
 export default function ClientsPage() {
   return (
     <main>
-      <PageHeader title={clients.title} intro={clients.intro} />
+      <PageHeader title={clients.title} />
       <section className="border-t border-navy">
         <LogoGrid logos={clients.logos} />
       </section>

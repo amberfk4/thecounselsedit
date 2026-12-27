@@ -19,6 +19,7 @@ export const pageFields = [
     type: "text",
     rows: 3,
     group: "page",
+    hidden: true,
   }),
   defineField({
     name: "description",

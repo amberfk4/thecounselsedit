@@ -10,7 +10,7 @@ export default function ServicesPage() {
 
   return (
     <main>
-      <PageHeader title={services.title} intro={services.intro} />
+      <PageHeader title={services.title} />
       <ul className="bg-brown text-white">
         {services.items.map((service) => (
           <li
@@ -20,7 +20,7 @@ export default function ServicesPage() {
             <h2 className="font-display text-[length:var(--text-headline)] leading-[1.12] normal-case tracking-normal">
               {service.name}
             </h2>
-            {service.description && <p className="max-w-[34rem] md:pt-3">{service.description}</p>}
+            {service.description && <p className="max-w-[34rem] whitespace-pre-line md:pt-3">{service.description}</p>}
           </li>
         ))}
       </ul>
